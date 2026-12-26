@@ -11,7 +11,7 @@ When: a slice reaches a choice that the spec and the code leave open.
 - A decision for the user stops the work. Name it, show the options with a recommendation, and wait for the answer. To build one option and ask afterwards is a guess.
 - A spec can define an interface and also have a criterion that the interface cannot meet. That is a decision for the user, even when one more method would satisfy both. The added method is the interface change. The criteria do not rank above the interface that the spec wrote down.
 - Settle every other decision that a run can answer by running it. Examples are which approach is faster, whether a call works, and which library handles the case. Measure or try each option, and pick one. Report what ran, what it showed, and the pick.
-- A choice of taste with no criterion behind it follows the code around it. Name the choice in the report.
+- Follow the user's instructions, the spec, and local conventions. When you make a design choice they leave open, record it with the alternatives you considered. Do this before you implement the choice. In the final report, list each choice with its alternatives. Omit routine details. Never invent alternatives.
 - Flag a problem outside the slice for a later round. Do not fix it in this one.
 
 Where it stops: drill settles decisions before implementation starts. This file covers the decisions that a slice finds.
